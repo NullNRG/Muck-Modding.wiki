@@ -1,4 +1,5 @@
 **Version 1.1075 Item ID's**
+* **InventoryItem**
 * Item Key = 0, Value = Bark (InventoryItem)
 * Item Key = 1, Value = Chest (InventoryItem)
 * Item Key = 2, Value = Coal (InventoryItem)
