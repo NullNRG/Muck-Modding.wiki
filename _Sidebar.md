@@ -3,7 +3,9 @@ Installing BepInEx
 
 ## Development Resources
 Setting up Visual Studio for BepInEx
+
 Creating your first plugin
+
 Adding custom items
 
 
