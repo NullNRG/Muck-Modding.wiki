@@ -3,5 +3,4 @@
 Adding custom items
 
 ## Knowledge Base
-Item ID's
-* Version 1.1075
+[Item ID's](https://github.com/NullNRG/Muck-Modding/wiki/Item-ID's)
