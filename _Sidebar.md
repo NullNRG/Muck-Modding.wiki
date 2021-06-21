@@ -1,8 +1,8 @@
 ## Getting Started
-Installing BepInEx
+[Installing BepInEx](https://github.com/NullNRG/Muck-Modding/wiki/Installing-BepInEx)
 
 ## Development Resources
-Setting up Visual Studio for BepInEx
+[Setting up Visual Studio for BepInEx](https://github.com/NullNRG/Muck-Modding/wiki/Setting-up-Visual-Studio-2019-for-BepInEx)
 
 Creating your first plugin
 
