@@ -6,13 +6,12 @@ BepInEx includes tools and libraries to
 * configure plugins and log game to desired outputs like console or file;
 * manage plugin dependencies.
 
-BepInEx is currently one of the most popular modding tools for Unity on GitHub.
-
+BepInEx is currently one of the most popular modding tools for Unity on GitHub.<br>
 You can download [BepInEx for Muck](https://muck.thunderstore.io/package/BepInEx/BepInExPack_Muck/) from muck.thunderstore.io
 
 # Installing
 
-Extract the archive you downloaded from above into a folder. Do not extract into the game folder.
-Move the contents of BepInExPack_Muck folder into the game folder (where the game executable is located).
-Run the game. If everything runs correctly, you will see BepInEx console pop up on your desktop.
+Extract the archive you downloaded from above into a folder. Do not extract into the game folder.<br>
+Move the contents of _BepInExPack_Muck_ folder into the game folder (where the game executable is located).<br>
+Run the game. If everything runs correctly, you will see BepInEx console pop up on your desktop.<br>
 
