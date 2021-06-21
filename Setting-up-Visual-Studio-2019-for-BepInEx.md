@@ -13,7 +13,6 @@ This guide details links and instructions to setup Visual Studio 2019 and the Mu
 
 
 ***
-<br>
 **Important notes:**<br>
 To get the publicized assemblies, make sure you have the Bepinex-Publicizer plugin installed in the Muck/BepInEx/plugins/ directory.<br>
 Then run the game at least once to generate the publicized assemblies. ( the template will complain about missing references if you don't )<br>
