@@ -1,4 +1,6 @@
-This guide details links and instructions to setup Visual Studio 2019 and the Muck Modding Template<b>
+This guide details links and instructions to setup Visual Studio 2019 and the Muck Modding Template<br>
+<br>
+**Requirements & initial installation:**<br>
 * [Visual Studio 2019: Community edition](https://visualstudio.microsoft.com/vs/community/)
 * * [Installing Visual Studio 2019](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2019)
 * [BepInEx for Muck](https://muck.thunderstore.io/package/BepInEx/BepInExPack_Muck/)
@@ -8,3 +10,6 @@ This guide details links and instructions to setup Visual Studio 2019 and the Mu
 * [Muck-BepInEx-ModTemplate](https://github.com/NullNRG/Muck-BepInEx-ModTemplate)
 * * [Installing the Muck Modding Template](https://github.com/NullNRG/Muck-BepInEx-ModTemplate/blob/main/README.md)
 <br>
+
+
+***
