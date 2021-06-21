@@ -1,4 +1,4 @@
-This guide details links of useful instructions for use with visual studio 2019 and the modding template<b>
+This guide details links for instructions to use with setting up visual studio 2019 and the modding template<b>
 * [Visual Studio 2019: Community edition](https://visualstudio.microsoft.com/vs/community/)
 * * [Installing Visual Studio 2019](https://docs.microsoft.com/en-us/visualstudio/install/install-visual-studio?view=vs-2019)
 * [BepInEx for Muck](https://muck.thunderstore.io/package/BepInEx/BepInExPack_Muck/)
