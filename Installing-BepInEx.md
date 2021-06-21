@@ -7,7 +7,7 @@ BepInEx includes tools and libraries to
 * manage plugin dependencies.
 
 BepInEx is currently one of the most popular modding tools for Unity on GitHub.<br>
-You can download [BepInEx for Muck](https://muck.thunderstore.io/package/BepInEx/BepInExPack_Muck/) from muck.thunderstore.io
+You can **download** [BepInEx for Muck](https://muck.thunderstore.io/package/BepInEx/BepInExPack_Muck/) from muck.thunderstore.io
 
 # Installing
 
