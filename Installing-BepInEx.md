@@ -15,3 +15,7 @@ Extract the archive you downloaded from above into a folder. Do not extract into
 Move the contents of _**BepInExPack_Muck**_ folder into the game folder (where the _Muck.exe_ game executable is located).<br>
 Run the game. If everything runs correctly, you will see BepInEx console pop up on your desktop.<br>
 
+
+***
+**Video Guide:**<br>
+https://youtu.be/ATRAAMNcJLs
