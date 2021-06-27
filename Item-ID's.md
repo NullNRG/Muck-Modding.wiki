@@ -1,131 +1,146 @@
-**Version 1.1075 Item ID's**
+**Version 1.2 Item ID's**
 * **InventoryItem**
-* Item Key = 0, Value = Bark (InventoryItem)
-* Item Key = 1, Value = Chest (InventoryItem)
-* Item Key = 2, Value = Coal (InventoryItem)
-* Item Key = 3, Value = Coin (InventoryItem)
-* Item Key = 4, Value = Flint (InventoryItem)
-* Item Key = 5, Value = Boots_Adamantite (InventoryItem)
-* Item Key = 6, Value = Boots_Chunkium (InventoryItem)
-* Item Key = 7, Value = Boots_Gold (InventoryItem)
-* Item Key = 8, Value = Boots_Mithril (InventoryItem)
-* Item Key = 9, Value = Boots_Steel (InventoryItem)
-* Item Key = 10, Value = Boots_Wolf (InventoryItem)
-* Item Key = 11, Value = Hat_Adamantite (InventoryItem)
-* Item Key = 12, Value = Hat_Chunkium (InventoryItem)
-* Item Key = 13, Value = Hat_Gold (InventoryItem)
-* Item Key = 14, Value = Hat_Mithril (InventoryItem)
-* Item Key = 15, Value = Hat_Steel (InventoryItem)
-* Item Key = 16, Value = Hat_Wolf (InventoryItem)
-* Item Key = 17, Value = Legs_Adamantite (InventoryItem)
-* Item Key = 18, Value = Legs_Chunkium (InventoryItem)
-* Item Key = 19, Value = Legs_Gold (InventoryItem)
-* Item Key = 20, Value = Legs_Mithril (InventoryItem)
-* Item Key = 21, Value = Legs_Steel (InventoryItem)
-* Item Key = 22, Value = Legs_wolf (InventoryItem)
-* Item Key = 23, Value = Torso_Adamantite (InventoryItem)
-* Item Key = 24, Value = Torso_Chunkium (InventoryItem)
-* Item Key = 25, Value = Torso_Gold (InventoryItem)
-* Item Key = 26, Value = Torso_Mithril (InventoryItem)
-* Item Key = 27, Value = Torso_Steel 3 (InventoryItem)
-* Item Key = 28, Value = Torso_wolf (InventoryItem)
-* Item Key = 29, Value = Planks_Window (InventoryItem)
-* Item Key = 30, Value = PlanksDoorway (InventoryItem)
-* Item Key = 31, Value = PlanksFloor (InventoryItem)
-* Item Key = 32, Value = PlanksPole (InventoryItem)
-* Item Key = 33, Value = PlanksPoleHalf (InventoryItem)
-* Item Key = 34, Value = PlanksRoof (InventoryItem)
-* Item Key = 35, Value = PlanksStairs (InventoryItem)
-* Item Key = 36, Value = PlanksStairsHalf (InventoryItem)
-* Item Key = 37, Value = PlanksWall (InventoryItem)
-* Item Key = 38, Value = PlanksWallHalf (InventoryItem)
-* Item Key = 39, Value = PlanksWallTilted (InventoryItem)
-* Item Key = 40, Value = Torch (InventoryItem)
-* Item Key = 41, Value = Apple (InventoryItem)
-* Item Key = 42, Value = Bowl (InventoryItem)
-* Item Key = 43, Value = Dough (InventoryItem)
-* Item Key = 44, Value = FlaxFibers (InventoryItem)
-* Item Key = 45, Value = Flower_blue (InventoryItem)
-* Item Key = 46, Value = Meat_Raw (InventoryItem)
-* Item Key = 47, Value = Shroom_Gulpon (InventoryItem)
-* Item Key = 48, Value = Shroom_Ligon (InventoryItem)
-* Item Key = 49, Value = Shroom_Slurbon (InventoryItem)
-* Item Key = 50, Value = Shroom_Sugon (InventoryItem)
-* Item Key = 51, Value = Wheat (InventoryItem)
-* Item Key = 52, Value = Bread (InventoryItem)
-* Item Key = 53, Value = Meat_Cooked (InventoryItem)
-* Item Key = 54, Value = Pie_Apple (InventoryItem)
-* Item Key = 55, Value = Pie_Meat (InventoryItem)
-* Item Key = 56, Value = Soup_meat (InventoryItem)
-* Item Key = 57, Value = Soup_Purple (InventoryItem)
-* Item Key = 58, Value = Soup_Red (InventoryItem)
-* Item Key = 59, Value = Soup_Sus (InventoryItem)
-* Item Key = 60, Value = Soup_Yellow (InventoryItem)
-* Item Key = 61, Value = AncientCore (InventoryItem)
-* Item Key = 62, Value = Bar_Adamantite (InventoryItem)
-* Item Key = 63, Value = Bar_Chunkium (InventoryItem)
-* Item Key = 64, Value = Bar_Gold (InventoryItem)
-* Item Key = 65, Value = Bar_iron (InventoryItem)
-* Item Key = 66, Value = Bar_Mithril (InventoryItem)
-* Item Key = 67, Value = Bone (InventoryItem)
-* Item Key = 68, Value = Fireball (InventoryItem)
-* Item Key = 69, Value = LightningBall (InventoryItem)
-* Item Key = 70, Value = RockProjectile (InventoryItem)
-* Item Key = 71, Value = RockProjectileRoll (InventoryItem)
-* Item Key = 72, Value = SwordProjectile (InventoryItem)
-* Item Key = 73, Value = WaterBall (InventoryItem)
-* Item Key = 74, Value = Windball (InventoryItem)
-* Item Key = 75, Value = Ore_Adamantite (InventoryItem)
-* Item Key = 76, Value = Ore_Chunkium (InventoryItem)
-* Item Key = 77, Value = Ore_Gold (InventoryItem)
-* Item Key = 78, Value = Ore_Iron (InventoryItem)
-* Item Key = 79, Value = Ore_Mithrill (InventoryItem)
-* Item Key = 80, Value = Rock (InventoryItem)
-* Item Key = 81, Value = Wood_birch (InventoryItem)
-* Item Key = 82, Value = Wood_DarkOak (InventoryItem)
-* Item Key = 83, Value = Wood_Fir (InventoryItem)
-* Item Key = 84, Value = Wood_normal (InventoryItem)
-* Item Key = 85, Value = Wood_oak (InventoryItem)
-* Item Key = 86, Value = Anvil (InventoryItem)
-* Item Key = 87, Value = Cauldron (InventoryItem)
-* Item Key = 88, Value = Fletching Table (InventoryItem)
-* Item Key = 89, Value = Furnace (InventoryItem)
-* Item Key = 90, Value = WorkBench (InventoryItem)
-* Item Key = 91, Value = Axe_Adamntite (InventoryItem)
-* Item Key = 92, Value = Axe_Gold (InventoryItem)
-* Item Key = 93, Value = Axe_Mithril (InventoryItem)
-* Item Key = 94, Value = Axe_Steel (InventoryItem)
-* Item Key = 95, Value = Axe_Wood (InventoryItem)
-* Item Key = 96, Value = Bow-Oak (InventoryItem)
-* Item Key = 97, Value = Bow_Basic (InventoryItem)
-* Item Key = 98, Value = Bow_Birch (InventoryItem)
-* Item Key = 99, Value = Bow_Fir (InventoryItem)
-* Item Key = 100, Value = BowAncient (InventoryItem)
-* Item Key = 101, Value = Pickaxe_Adamantite (InventoryItem)
-* Item Key = 102, Value = Pickaxe_Gold (InventoryItem)
-* Item Key = 103, Value = Pickaxe_Mithril (InventoryItem)
-* Item Key = 104, Value = Pickaxe_Steel (InventoryItem)
-* Item Key = 105, Value = Pickaxe_Wood (InventoryItem)
-* Item Key = 106, Value = Rope (InventoryItem)
-* Item Key = 107, Value = shovel_stone (InventoryItem)
-* Item Key = 108, Value = Sword_Adamantite (InventoryItem)
-* Item Key = 109, Value = Sword_Gold (InventoryItem)
-* Item Key = 110, Value = Sword_Mithril (InventoryItem)
-* Item Key = 111, Value = Sword_Steel (InventoryItem)
-* Item Key = 112, Value = Arrow_Adamantite (InventoryItem)
-* Item Key = 113, Value = Arrow_Fire (InventoryItem)
-* Item Key = 114, Value = Arrow_Flint (InventoryItem)
-* Item Key = 115, Value = Arrow_Lightning (InventoryItem)
-* Item Key = 116, Value = Arrow_Mithril (InventoryItem)
-* Item Key = 117, Value = Arrow_Steel (InventoryItem)
-* Item Key = 118, Value = Arrow_Water (InventoryItem)
-* Item Key = 119, Value = Chunky Hammer (InventoryItem)
-* Item Key = 120, Value = Gronks sword (InventoryItem)
-* Item Key = 121, Value = Gronks swordProjectile (InventoryItem)
-* Item Key = 122, Value = WyvernDagger (InventoryItem)
-* Item Key = 123, Value = Blade (InventoryItem)
-* Item Key = 124, Value = Hammer Shaft (InventoryItem)
-* Item Key = 125, Value = Sword Hilt (InventoryItem)
-* Item Key = 126, Value = WolfClaws (InventoryItem)
-* Item Key = 127, Value = WolfSkin (InventoryItem)
-* Item Key = 128, Value = WyvernClaws (InventoryItem)
+* Item Key: 0, Item Value: Bark
+* Item Key: 1, Item Value: Chest
+* Item Key: 2, Item Value: Coal
+* Item Key: 3, Item Value: Coin
+* Item Key: 4, Item Value: Flint
+* Item Key: 5, Item Value: Boots_Adamantite
+* Item Key: 6, Item Value: Boots_Chunkium
+* Item Key: 7, Item Value: Boots_Gold
+* Item Key: 8, Item Value: Boots_Mithril
+* Item Key: 9, Item Value: Boots_Steel
+* Item Key: 10, Item Value: Boots_Wolf
+* Item Key: 11, Item Value: Hat_Adamantite
+* Item Key: 12, Item Value: Hat_Chunkium
+* Item Key: 13, Item Value: Hat_Gold
+* Item Key: 14, Item Value: Hat_Mithril
+* Item Key: 15, Item Value: Hat_Steel
+* Item Key: 16, Item Value: Hat_Wolf
+* Item Key: 17, Item Value: Legs_Adamantite
+* Item Key: 18, Item Value: Legs_Chunkium
+* Item Key: 19, Item Value: Legs_Gold
+* Item Key: 20, Item Value: Legs_Mithril
+* Item Key: 21, Item Value: Legs_Steel
+* Item Key: 22, Item Value: Legs_wolf
+* Item Key: 23, Item Value: Torso_Adamantite
+* Item Key: 24, Item Value: Torso_Chunkium
+* Item Key: 25, Item Value: Torso_Gold
+* Item Key: 26, Item Value: Torso_Mithril
+* Item Key: 27, Item Value: Torso_Steel 3
+* Item Key: 28, Item Value: Torso_wolf
+* Item Key: 29, Item Value: Planks_Window
+* Item Key: 30, Item Value: PlanksDoorway
+* Item Key: 31, Item Value: PlanksFloor
+* Item Key: 32, Item Value: PlanksPole
+* Item Key: 33, Item Value: PlanksPoleHalf
+* Item Key: 34, Item Value: PlanksRoof
+* Item Key: 35, Item Value: PlanksStairs
+* Item Key: 36, Item Value: PlanksStairsHalf
+* Item Key: 37, Item Value: PlanksWall
+* Item Key: 38, Item Value: PlanksWallHalf
+* Item Key: 39, Item Value: PlanksWallTilted
+* Item Key: 40, Item Value: Torch
+* Item Key: 41, Item Value: Apple
+* Item Key: 42, Item Value: Bowl
+* Item Key: 43, Item Value: Dough
+* Item Key: 44, Item Value: FlaxFibers
+* Item Key: 45, Item Value: Flower_blue
+* Item Key: 46, Item Value: Meat_Raw
+* Item Key: 47, Item Value: Shroom_Gulpon
+* Item Key: 48, Item Value: Shroom_Ligon
+* Item Key: 49, Item Value: Shroom_Slurbon
+* Item Key: 50, Item Value: Shroom_Sugon
+* Item Key: 51, Item Value: Wheat
+* Item Key: 52, Item Value: Bread
+* Item Key: 53, Item Value: Meat_Cooked
+* Item Key: 54, Item Value: Pie_Apple
+* Item Key: 55, Item Value: Pie_Meat
+* Item Key: 56, Item Value: Soup_meat
+* Item Key: 57, Item Value: Soup_Purple
+* Item Key: 58, Item Value: Soup_Red
+* Item Key: 59, Item Value: Soup_Sus
+* Item Key: 60, Item Value: Soup_Yellow
+* Item Key: 61, Item Value: AncientCore
+* Item Key: 62, Item Value: Bar_Adamantite
+* Item Key: 63, Item Value: Bar_Chunkium
+* Item Key: 64, Item Value: Bar_Gold
+* Item Key: 65, Item Value: Bar_iron
+* Item Key: 66, Item Value: Bar_Mithril
+* Item Key: 67, Item Value: Bone
+* Item Key: 68, Item Value: DragonFireball
+* Item Key: 69, Item Value: Fireball
+* Item Key: 70, Item Value: LightningBall
+* Item Key: 71, Item Value: RockProjectile
+* Item Key: 72, Item Value: RockProjectileRoll
+* Item Key: 73, Item Value: SpikeAttack
+* Item Key: 74, Item Value: SwordProjectile
+* Item Key: 75, Item Value: WaterBall
+* Item Key: 76, Item Value: Windball
+* Item Key: 77, Item Value: Ore_Adamantite
+* Item Key: 78, Item Value: Ore_Chunkium
+* Item Key: 79, Item Value: Ore_Gold
+* Item Key: 80, Item Value: Ore_Iron
+* Item Key: 81, Item Value: Ore_Mithrill
+* Item Key: 82, Item Value: Ore_Ruby
+* Item Key: 83, Item Value: Rock
+* Item Key: 84, Item Value: Wood_birch
+* Item Key: 85, Item Value: Wood_DarkOak
+* Item Key: 86, Item Value: Wood_Fir
+* Item Key: 87, Item Value: Wood_normal
+* Item Key: 88, Item Value: Wood_oak
+* Item Key: 89, Item Value: Anvil
+* Item Key: 90, Item Value: Cauldron
+* Item Key: 91, Item Value: Fletching Table
+* Item Key: 92, Item Value: Furnace
+* Item Key: 93, Item Value: WorkBench
+* Item Key: 94, Item Value: Boat Map
+* Item Key: 95, Item Value: Gem map
+* Item Key: 96, Item Value: GemBlue
+* Item Key: 97, Item Value: GemGreen
+* Item Key: 98, Item Value: GemPink
+* Item Key: 99, Item Value: GemRed
+* Item Key: 100, Item Value: GemYellow
+* Item Key: 101, Item Value: Axe_Adamntite
+* Item Key: 102, Item Value: Axe_Gold
+* Item Key: 103, Item Value: Axe_Mithril
+* Item Key: 104, Item Value: Axe_Steel
+* Item Key: 105, Item Value: Axe_Wood
+* Item Key: 106, Item Value: Bow-Oak
+* Item Key: 107, Item Value: Bow_Basic
+* Item Key: 108, Item Value: Bow_Birch
+* Item Key: 109, Item Value: Bow_Fir
+* Item Key: 110, Item Value: BowAncient
+* Item Key: 111, Item Value: Pickaxe_Adamantite
+* Item Key: 112, Item Value: Pickaxe_Gold
+* Item Key: 113, Item Value: Pickaxe_Mithril
+* Item Key: 114, Item Value: Pickaxe_Steel
+* Item Key: 115, Item Value: Pickaxe_Wood
+* Item Key: 116, Item Value: Rope
+* Item Key: 117, Item Value: shovel_stone
+* Item Key: 118, Item Value: Sword_Adamantite
+* Item Key: 119, Item Value: Sword_Gold
+* Item Key: 120, Item Value: Sword_Mithril
+* Item Key: 121, Item Value: Sword_Steel
+* Item Key: 122, Item Value: TestTool
+* Item Key: 123, Item Value: Arrow_Adamantite
+* Item Key: 124, Item Value: Arrow_Fire
+* Item Key: 125, Item Value: Arrow_Flint
+* Item Key: 126, Item Value: Arrow_Lightning
+* Item Key: 127, Item Value: Arrow_Mithril
+* Item Key: 128, Item Value: Arrow_Steel
+* Item Key: 129, Item Value: Arrow_Water
+* Item Key: 130, Item Value: Chunky Hammer
+* Item Key: 131, Item Value: Gronks sword
+* Item Key: 132, Item Value: Gronks swordProjectile
+* Item Key: 133, Item Value: WyvernDagger
+* Item Key: 134, Item Value: Blade
+* Item Key: 135, Item Value: Hammer Shaft
+* Item Key: 136, Item Value: Sword Hilt
+* Item Key: 137, Item Value: WolfClaws
+* Item Key: 138, Item Value: WolfSkin
+* Item Key: 139, Item Value: WyvernClaws
+* Item Key: 140, Item Value: Bar_Obamium
+* Item Key: 141, Item Value: Ore_Obamium
+* Item Key: 142, Item Value: BlackShard
+* Item Key: 143, Item Value: NightBlade
